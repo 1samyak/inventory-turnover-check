@@ -1,0 +1,30 @@
+{
+  "cost_of_sales": {
+    "entity": "EXAMPLE",
+    "scope": "consolidated",
+    "currency": "USD",
+    "start": "2026-01-01",
+    "end": "2026-03-31",
+    "scale": 1000,
+    "value": 450,
+    "source": "synthetic P&L p.5"
+  },
+  "opening_inventory": {
+    "entity": "EXAMPLE",
+    "scope": "consolidated",
+    "currency": "USD",
+    "date": "2025-12-31",
+    "scale": 1000,
+    "value": 90,
+    "source": "synthetic balance sheet p.6"
+  },
+  "closing_inventory": {
+    "entity": "EXAMPLE",
+    "scope": "consolidated",
+    "currency": "USD",
+    "date": "2026-03-31",
+    "scale": 1000000,
+    "value": 0.11,
+    "source": "synthetic balance sheet p.6"
+  }
+}
